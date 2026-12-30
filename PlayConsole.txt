@@ -29,7 +29,9 @@ Recopila datos: Sí. Cifrados en tránsito: Sí. Se puede pedir el borrado: Sí.
 - Fotos (la imagen del ícono que sube el desarrollador): funciones de la app, opcional.
 - Interacciones con la app (días de prueba): funciones de la app.
 - Otro contenido generado por usuarios (descripciones, comentarios, denuncias)
-- Mensajes (chat dentro de la app): funciones de la app.: funciones de la app.
+- Mensajes (chat dentro de la app): funciones de la app.
+- Actividad en apps: tiempo de uso de las apps en prueba (opcional, con permiso) y si están instaladas: funciones de la app.
+PERMISO DE DATOS DE USO: si Play Console pide justificarlo, explicá que verifica que el tester usó la app en prueba; la app lo explica antes de pedirlo.: funciones de la app.
 Vende datos o publicidad: No.
 
 QUÉ ARCHIVO SUBIR
